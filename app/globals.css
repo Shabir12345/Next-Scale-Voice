@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 211 100% 97%;
+    --foreground: 215 41% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 41% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 41% 14%;
+
+    --primary: 214.6 89% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 145 62% 90%;
+    --secondary-foreground: 154 82% 18%;
+
+    --muted: 213 40% 94%;
+    --muted-foreground: 215 18% 40%;
+
+    --accent: 144.9 100% 39.2%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 213 56% 88%;
+    --input: 213 56% 88%;
+    --ring: 214.6 89% 50%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 221 65% 6%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 47% 10%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 221 65% 6%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 214.6 89% 56%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 150 38% 20%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 220 25% 18%;
+    --muted-foreground: 210 18% 72%;
+
+    --accent: 149 60% 28%;
+    --accent-foreground: 210 40% 96%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 27% 20%;
+    --input: 217 27% 20%;
+    --ring: 214.6 89% 56%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-sans text-foreground antialiased;
+    background-image: radial-gradient(circle at 15% 20%, hsl(216 100% 92%) 0, transparent 45%),
+      radial-gradient(circle at 80% 0%, hsl(147 82% 88%) 0, transparent 40%),
+      linear-gradient(120deg, hsl(210 100% 99%), hsl(210 60% 98%));
+    background-attachment: fixed;
+  }
+}
